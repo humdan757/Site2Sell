@@ -19,6 +19,7 @@ import {
   TrendingUp, 
   Zap, 
   Globe, 
+  ShieldCheck,
   Layout, 
   Video, 
   Target, 
@@ -544,14 +545,14 @@ const Hero = () => {
             transition={{ duration: 0.6 }}
           >
             <Badge className="mb-6 bg-gold/10 text-gold border-gold/20 hover:bg-gold/20 px-4 py-1">
-              #1 Digital Marketing Agency in Pakistan
+              #1 Digital Marketing Agency
             </Badge>
             <h1 className="text-6xl md:text-8xl font-display font-bold leading-[0.9] tracking-tighter mb-8">
               We Don't Just Build Sites. <br />
               <span className="text-gold">We Build Sales.</span>
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl mb-10 leading-relaxed">
-              Scale your business with high-converting Meta Ads, TikTok strategies, and premium E-commerce stores designed for the Pakistani market.
+              Scale your business with high-converting Meta Ads, TikTok strategies, and premium E-commerce stores designed for growth.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button 
@@ -704,7 +705,7 @@ const Solutions = ({ onNavigate }: { onNavigate: (page: string) => void }) => {
     {
       id: "tiktok-ads",
       title: "TikTok Ads",
-      desc: "Tap into the fastest-growing platform in Pakistan with viral-ready video ads and creative strategies.",
+      desc: "Tap into the fastest-growing platform with viral-ready video ads and creative strategies.",
       icon: <PlayCircle className="w-8 h-8" />,
       tag: "Growth",
       internal: true,
@@ -1220,7 +1221,7 @@ const Contact = () => {
                 title="Threads"
               >
                 <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-                  <path d="M19.21 12.02c0 3.35-2.26 5.1-6.24 5.1-4.58 0-7.93-2.67-7.93-8.71 0-5.65 3.25-8.54 7.2-8.54 3.05 0 5.48 1.6 6.44 4.27.2.55.31 1.18.31 1.86 0 .24-.02.47-.04.7l-1.3-.11c.03-.19.04-.39.04-.6 0-1.15-.29-2.11-.9-2.87-.77-.96-1.96-1.49-3.56-1.49-3.01 0-5.37 2.17-5.37 6.77 0 4.64 2.38 6.88 6.1 6.88 2.93 0 4.72-1.29 4.72-3.82V11.4c0-1.1-.29-1.86-.88-2.27-.37-.25-.87-.37-1.49-.37-.54 0-.95.12-1.22.37-.27.25-.4.6-.4 1.1v.24c0 .59.11 1.06.34 1.41.23.35.57.53 1.01.53.38 0 .69-.12.94-.35.16-.15.26-.33.32-.55h1.38c-.06.27-.11.52-.11.74 0 2.23-1.08 3.6-2.99 3.6-1.3 0-2.39-.81-2.74-2.02-.05-.19-.09-.39-.09-.6 0-3.01 2.13-5.02 5.15-5.02 1.03 0 1.99.18 2.71.48l.31.14v4.03c0 .16.01.32.03.46.03.31.08.54.13.71.15.44.39.75.71.95.43.26.94.39 1.52.39 1.09 0 1.97-.49 2.42-1.34.29-.55.41-1.27.41-2.19v-.09c0-3.35-2.27-5.1-6.25-5.1z" />
+                  <path d="M12.5 19.5c-4 0-6.5-2.5-6.5-7s2.5-7 6.5-7 6.5 2.5 6.5 7v1.5c0 1-.5 1.5-1 1.5s-1-.5-1-1.5v-4.5c0-2-1.5-3.5-3.5-3.5s-3.5 1.5-3.5 3.5 1.5 3.5 3.5 3.5c1 0 1.5-.5 2-1 .5 1 1 1.5 2 1.5 2 0 3.5-1.5 3.5-4s-1.5-7-6.5-7-8.5 4-8.5 9.5 4 10.5 10.5 10.5c2 0 4-.5 5.5-1.5l-1-1.5c-1.5 1-3 1-4.5 1z" />
                 </svg>
               </Button>
               <Button 
@@ -1360,7 +1361,7 @@ const Footer = ({ onNavigate }: { onNavigate: (page: string) => void }) => {
             </a>
             <a href="https://www.threads.com/@site2sell?xmt=AQF0uUk-APBkfv7ZZysxb25pavSNlpZAxRT8jD8mF0AzAsQ" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gold transition-colors">
               <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-                <path d="M19.21 12.02c0 3.35-2.26 5.1-6.24 5.1-4.58 0-7.93-2.67-7.93-8.71 0-5.65 3.25-8.54 7.2-8.54 3.05 0 5.48 1.6 6.44 4.27.2.55.31 1.18.31 1.86 0 .24-.02.47-.04.7l-1.3-.11c.03-.19.04-.39.04-.6 0-1.15-.29-2.11-.9-2.87-.77-.96-1.96-1.49-3.56-1.49-3.01 0-5.37 2.17-5.37 6.77 0 4.64 2.38 6.88 6.1 6.88 2.93 0 4.72-1.29 4.72-3.82V11.4c0-1.1-.29-1.86-.88-2.27-.37-.25-.87-.37-1.49-.37-.54 0-.95.12-1.22.37-.27.25-.4.6-.4 1.1v.24c0 .59.11 1.06.34 1.41.23.35.57.53 1.01.53.38 0 .69-.12.94-.35.16-.15.26-.33.32-.55h1.38c-.06.27-.11.52-.11.74 0 2.23-1.08 3.6-2.99 3.6-1.3 0-2.39-.81-2.74-2.02-.05-.19-.09-.39-.09-.6 0-3.01 2.13-5.02 5.15-5.02 1.03 0 1.99.18 2.71.48l.31.14v4.03c0 .16.01.32.03.46.03.31.08.54.13.71.15.44.39.75.71.95.43.26.94.39 1.52.39 1.09 0 1.97-.49 2.42-1.34.29-.55.41-1.27.41-2.19v-.09c0-3.35-2.27-5.1-6.25-5.1z" />
+                <path d="M12.5 19.5c-4 0-6.5-2.5-6.5-7s2.5-7 6.5-7 6.5 2.5 6.5 7v1.5c0 1-.5 1.5-1 1.5s-1-.5-1-1.5v-4.5c0-2-1.5-3.5-3.5-3.5s-3.5 1.5-3.5 3.5 1.5 3.5 3.5 3.5c1 0 1.5-.5 2-1 .5 1 1 1.5 2 1.5 2 0 3.5-1.5 3.5-4s-1.5-7-6.5-7-8.5 4-8.5 9.5 4 10.5 10.5 10.5c2 0 4-.5 5.5-1.5l-1-1.5c-1.5 1-3 1-4.5 1z" />
               </svg>
             </a>
             <a href="https://x.com/Site2Sell" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gold transition-colors">
@@ -1397,7 +1398,7 @@ const ShareButton = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const shareUrl = window.location.origin;
-  const shareText = "Check out Site2Sell - Premium Digital Marketing Agency in Pakistan!";
+  const shareText = "Check out Site2Sell - Premium Digital Marketing Agency!";
 
   const platforms = [
     {
@@ -2187,7 +2188,7 @@ const AboutUsPage = ({ onNavigate }: { onNavigate: (page: string) => void }) => 
             Our Story
           </Badge>
           <h1 className="text-4xl md:text-6xl font-bold mb-6">About Us</h1>
-          <p className="text-xl text-muted-foreground">Building the future of digital marketing in Pakistan.</p>
+          <p className="text-xl text-muted-foreground">Building the future of digital marketing.</p>
         </motion.div>
 
         <div className="space-y-12">
@@ -2290,106 +2291,378 @@ const AboutUsPage = ({ onNavigate }: { onNavigate: (page: string) => void }) => 
 };
 
 const PartnersCertsPage = ({ onNavigate }: { onNavigate: (page: string) => void }) => {
+  const whatsappUrl = "https://wa.me/923395200712?text=" + encodeURIComponent("Hi, I saw your Partners & Certifications page and want to know more about your services.");
+
   return (
-    <div className="pt-32 pb-24 bg-[#fafafa]">
-      <div className="container mx-auto px-6 max-w-4xl">
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="text-center mb-16"
-        >
-          <Badge className="bg-gold/10 text-gold hover:bg-gold/20 mb-4 px-4 py-1 rounded-full border-none">
-            Trust & Expertise
-          </Badge>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">Partners & Certifications</h1>
-          <p className="text-xl text-muted-foreground">Collaborating with the best to deliver excellence.</p>
-        </motion.div>
-
-        <div className="space-y-12">
-          <motion.section
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100"
-          >
-            <h2 className="text-3xl font-bold mb-4 text-center">Our Partners</h2>
-            <p className="text-lg text-muted-foreground leading-relaxed text-center mb-12">
-              We collaborate with trusted platforms and tools to deliver the best results for our clients. These partnerships allow us to stay ahead of industry trends and provide cutting-edge solutions.
-            </p>
-            
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-8 items-center opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
-              {[
-                { name: "Meta", icon: <Facebook className="w-12 h-12" /> },
-                { name: "TikTok", icon: <Video className="w-12 h-12" /> },
-                { name: "Shopify", icon: <Rocket className="w-12 h-12" /> },
-                { name: "WordPress", icon: <Layout className="w-12 h-12" /> },
-                { name: "Instagram", icon: <Instagram className="w-12 h-12" /> }
-              ].map((partner, i) => (
-                <div key={i} className="flex flex-col items-center gap-4 p-6 rounded-2xl hover:bg-gray-50 transition-colors">
-                  <div className="text-black">{partner.icon}</div>
-                  <span className="font-bold text-sm uppercase tracking-widest">{partner.name}</span>
-                </div>
-              ))}
-            </div>
-          </motion.section>
-
-          <motion.section
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
-            className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100"
-          >
-            <h2 className="text-3xl font-bold mb-8">Certifications</h2>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="space-y-4">
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  Our team is trained and experienced in managing high-performing digital campaigns using industry best practices. We hold certifications from major platforms to ensure your ad spend is managed by experts.
-                </p>
-                <ul className="space-y-3">
-                  {[
-                    "Meta Blueprint Certified",
-                    "TikTok Academy Graduate",
-                    "Shopify Partner Program",
-                    "HubSpot Inbound Marketing"
-                  ].map((cert, i) => (
-                    <li key={i} className="flex items-center gap-3">
-                      <Zap className="w-5 h-5 text-gold" />
-                      <span className="font-medium">{cert}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div className="bg-gray-50 rounded-2xl p-8 flex items-center justify-center">
-                <div className="text-center space-y-4">
-                  <div className="w-24 h-24 bg-gold/10 rounded-full flex items-center justify-center text-gold mx-auto">
-                    <Star className="w-12 h-12" />
-                  </div>
-                  <div className="font-black text-2xl uppercase tracking-tighter">Certified Expert</div>
-                  <div className="text-xs text-muted-foreground uppercase tracking-widest font-bold">Verified Agency Status</div>
-                </div>
-              </div>
-            </div>
-          </motion.section>
-
+    <div className="bg-white selection:bg-gold selection:text-white">
+      {/* 1. Hero Section */}
+      <section className="pt-40 pb-32 border-b border-gray-100 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-[0.03] pointer-events-none">
+          <img 
+            src="https://picsum.photos/seed/digital-network/1920/1080" 
+            className="w-full h-full object-cover" 
+            referrerPolicy="no-referrer"
+            alt="Hero Background"
+          />
+        </div>
+        <div className="container mx-auto px-6 max-w-5xl text-center relative z-10">
           <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.3 }}
-            className="bg-gold text-white rounded-3xl p-12 text-center"
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 1, ease: "easeOut" }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Work With Certified Experts</h2>
-            <Button 
-              onClick={() => {
-                onNavigate('consultation');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              className="bg-white text-gold hover:bg-white/90 rounded-full px-10 h-14 text-lg font-bold"
-            >
-              Book Consultation
-            </Button>
+            <Badge className="bg-gold/10 text-gold hover:bg-gold/20 mb-8 px-6 py-2 rounded-full border-none text-sm font-bold uppercase tracking-widest">
+              Trust & Quality
+            </Badge>
+            <h1 className="text-5xl md:text-8xl font-bold mb-8 tracking-tighter text-black leading-[1.1]">
+              Powering Growth with <br className="hidden md:block" />
+              <span className="text-gold">Trusted Partners</span>
+            </h1>
+            <p className="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto leading-relaxed font-medium">
+              At Site2Sell, we collaborate with leading platforms and certified tools to deliver high-performance marketing solutions for businesses worldwide.
+            </p>
           </motion.div>
         </div>
-      </div>
+      </section>
+
+      {/* 2. Partner Logos Strip */}
+      <section className="py-24 bg-[#f8f9fa] overflow-hidden border-b border-gray-100 flex flex-col items-center">
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="container mx-auto px-6 mb-16 text-center"
+        >
+          <span className="text-xs font-black uppercase tracking-[0.4em] text-gray-400 bg-white px-4 py-2 rounded-full shadow-sm border border-gray-100">Our Strategic Ecosystem</span>
+        </motion.div>
+        
+        <div className="relative flex w-full overflow-hidden">
+          <motion.div 
+            className="flex whitespace-nowrap"
+            animate={{ x: ["0%", "-50%"] }}
+            transition={{ 
+              repeat: Infinity, 
+              duration: 30, 
+              ease: "linear" 
+            }}
+          >
+            {[
+              { name: "Meta", color: "#0668E1", icon: <Facebook className="w-8 h-8" /> },
+              { name: "Google Ads", color: "#4285F4", icon: <Target className="w-8 h-8" /> },
+              { name: "TikTok", color: "#000000", icon: <Music className="w-8 h-8" /> },
+              { name: "Shopify", color: "#95BF47", icon: <ShoppingBag className="w-8 h-8" /> },
+              { name: "YouTube", color: "#FF0000", icon: <PlayCircle className="w-8 h-8" /> },
+              { name: "Microsoft", color: "#00A4EF", icon: <Monitor className="w-8 h-8" /> },
+              { name: "Meta", color: "#0668E1", icon: <Facebook className="w-8 h-8" /> },
+              { name: "Google Ads", color: "#4285F4", icon: <Target className="w-8 h-8" /> },
+              { name: "TikTok", color: "#000000", icon: <Music className="w-8 h-8" /> },
+              { name: "Shopify", color: "#95BF47", icon: <ShoppingBag className="w-8 h-8" /> },
+              { name: "YouTube", color: "#FF0000", icon: <PlayCircle className="w-8 h-8" /> },
+              { name: "Microsoft", color: "#00A4EF", icon: <Monitor className="w-8 h-8" /> }
+            ].map((logo, i) => (
+              <div key={i} className="flex items-center gap-6 px-16 group">
+                <div 
+                  className="w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-300 shadow-md group-hover:shadow-xl group-hover:-translate-y-1 bg-white"
+                  style={{ color: logo.color }}
+                >
+                  {logo.icon}
+                </div>
+                <span 
+                  className="text-4xl font-black tracking-tighter transition-all duration-300"
+                  style={{ color: logo.name === "TikTok" ? "#000000" : logo.color }}
+                >
+                  {logo.name}
+                </span>
+              </div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+
+      {/* 3. Featured Partner Image + Description */}
+      <section className="py-24 md:py-32">
+        <div className="container mx-auto px-6">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -60 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="relative aspect-square rounded-[40px] overflow-hidden group shadow-2xl border border-gray-100"
+            >
+              <motion.img 
+                src="https://picsum.photos/seed/analytics-dashboard/1200/1200" 
+                alt="Partner Growth"
+                whileHover={{ scale: 1.08 }}
+                transition={{ duration: 0.6 }}
+                className="w-full h-full object-cover"
+                referrerPolicy="no-referrer"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
+              <div className="absolute bottom-10 left-10 text-white z-10 translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+                <p className="text-gold font-bold uppercase tracking-widest text-xs mb-3">Growth Partner</p>
+                <h3 className="text-3xl font-bold tracking-tight">Scaling with Excellence</h3>
+              </div>
+            </motion.div>
+            
+            <motion.div
+              initial={{ opacity: 0, x: 50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+            >
+              <Badge className="bg-gold/10 text-gold mb-6 px-4 py-1 rounded-full border-none">Global Expertise</Badge>
+              <h2 className="text-4xl md:text-5xl font-bold mb-8 tracking-tighter">Scalable & Data-Driven Solutions</h2>
+              <p className="text-xl text-gray-500 leading-relaxed mb-10">
+                We leverage powerful platforms like Meta, Google, and TikTok to create high-converting campaigns for our clients. Our partnerships allow us to deliver scalable and data-driven marketing solutions that drive real business results.
+              </p>
+              <Button 
+                onClick={() => window.open(whatsappUrl, '_blank')}
+                className="bg-black text-white hover:bg-gold transition-colors rounded-full px-12 h-16 font-bold text-lg"
+              >
+                Discuss Growth <ArrowRight className="ml-2 w-6 h-6" />
+              </Button>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Why Our Credentials Matter */}
+      <section className="py-24 md:py-32 bg-[#fafafa]">
+        <div className="container mx-auto px-6 text-center mb-20">
+          <Badge className="bg-white shadow-sm text-gold border-none mb-4">Quality Assurance</Badge>
+          <h2 className="text-4xl md:text-6xl font-bold tracking-tighter">Why Our Credentials Matter</h2>
+        </div>
+        <div className="container mx-auto px-6">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
+             <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="space-y-6"
+            >
+              {[
+                "Certified ad specialists across multiple platforms",
+                "Proven experience in scaling e-commerce brands",
+                "Data-driven strategies for consistent growth",
+                "Trusted by clients for performance marketing"
+              ].map((point, i) => (
+                <div key={i} className="flex items-start gap-5 p-8 bg-white rounded-3xl shadow-sm border border-gray-100 group hover:border-gold transition-all duration-300 hover:shadow-xl hover:shadow-gold/5">
+                  <div className="w-14 h-14 rounded-2xl bg-gold/10 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-white transition-all duration-300">
+                    <ShieldCheck className="w-8 h-8" />
+                  </div>
+                  <div>
+                    <p className="font-bold text-xl text-black leading-tight">{point}</p>
+                    <p className="text-gray-400 mt-2 text-sm">We maintain the highest standards of platform-specific certifications to ensure your success.</p>
+                  </div>
+                </div>
+              ))}
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 60 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="relative"
+            >
+               <div className="absolute -inset-10 bg-gold/5 blur-[120px] rounded-full animate-pulse" />
+               <motion.div 
+                 whileHover={{ scale: 1.02 }}
+                 transition={{ duration: 0.4 }}
+                 className="relative rounded-[50px] overflow-hidden shadow-2xl z-10 border-[12px] border-white"
+               >
+                  <img 
+                    src="https://picsum.photos/seed/expert-analytics/1000/1200" 
+                    alt="Credentials"
+                    className="w-full object-cover hover:scale-105 transition-transform duration-700"
+                    referrerPolicy="no-referrer"
+                  />
+               </motion.div>
+               <div className="absolute -bottom-10 -left-10 bg-black text-white p-10 rounded-3xl z-20 shadow-2xl hidden md:block">
+                  <Star className="text-gold w-10 h-10 mb-4 fill-gold" />
+                  <p className="text-2xl font-bold">100% Certified</p>
+                  <p className="text-gray-400">Verified Agency Expertise</p>
+               </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+       {/* 5. Strategic Partnerships */}
+       <section className="py-24 md:py-32">
+        <div className="container mx-auto px-6">
+          <div className="grid md:grid-cols-2 gap-16 items-center">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="grid grid-cols-2 gap-6 order-2 md:order-1"
+            >
+              <div className="space-y-6">
+                <motion.div 
+                  whileHover={{ y: -10 }}
+                  className="h-64 bg-gray-100 rounded-3xl overflow-hidden shadow-lg border border-gray-100 hover:border-gold transition-all duration-300"
+                >
+                  <img src="https://picsum.photos/seed/business-handshake/600/800" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" referrerPolicy="no-referrer" alt="Strategic 1" />
+                </motion.div>
+                <motion.div 
+                  whileHover={{ scale: 1.05 }}
+                  className="h-48 bg-gold rounded-3xl flex items-center justify-center p-8 text-white shadow-xl shadow-gold/20"
+                >
+                  <TrendingUp className="w-20 h-20" />
+                </motion.div>
+              </div>
+              <div className="space-y-6 pt-12">
+                 <motion.div 
+                   whileHover={{ scale: 1.05 }}
+                   className="h-48 bg-black rounded-3xl flex items-center justify-center p-8 text-white shadow-2xl"
+                 >
+                  <Zap className="w-20 h-20 text-gold shadow-gold" />
+                </motion.div>
+                <motion.div 
+                  whileHover={{ y: -10 }}
+                  className="h-64 bg-gray-100 rounded-3xl overflow-hidden shadow-lg border border-gray-100 hover:border-gold transition-all duration-300"
+                >
+                  <img src="https://picsum.photos/seed/team-collaboration/600/800" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" referrerPolicy="no-referrer" alt="Strategic 2" />
+                </motion.div>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="order-1 md:order-2"
+            >
+               <Badge className="bg-gold/10 text-gold mb-6 px-4 py-1 rounded-full border-none">Collaborations</Badge>
+              <h2 className="text-4xl md:text-6xl font-bold mb-8 tracking-tighter text-black">Strategic Partnerships</h2>
+              <p className="text-xl text-gray-500 leading-relaxed mb-10">
+                Our partnerships with top platforms and tools help us deliver better targeting, higher ROI, and faster scaling for your business. We go beyond simple tool usage; we focus on deep platform integrations to maximize your reach.
+              </p>
+              <Button 
+                onClick={() => window.open(whatsappUrl, '_blank')}
+                className="bg-gold text-white hover:bg-black rounded-full px-12 h-16 font-bold text-lg transition-all"
+              >
+                Learn More About Our Network
+              </Button>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Consultation CTA Section */}
+      <section className="py-24 md:py-32">
+        <div className="container mx-auto px-6">
+          <div className="bg-black rounded-[60px] overflow-hidden p-8 md:p-24 relative shadow-[0_50px_100px_-20px_rgba(184,134,11,0.2)]">
+             <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gold/10 blur-[150px] rounded-full -mr-64 -mt-64" />
+             <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gold/5 blur-[100px] rounded-full -ml-32 -mb-32" />
+
+             <div className="grid lg:grid-cols-2 gap-20 relative z-10 items-center">
+                <motion.div
+                  initial={{ opacity: 0, x: -40 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.8 }}
+                >
+                  <Badge className="bg-gold text-white border-none mb-6 px-4 py-1 rounded-full uppercase tracking-widest text-[10px] font-bold">Ready to scale?</Badge>
+                   <h2 className="text-4xl md:text-6xl font-bold mb-10 tracking-tighter leading-[1.1] text-white">
+                    Simplifying Marketing, <br />
+                    <span className="text-gold">Empowering Business</span>
+                   </h2>
+                   
+                   <div className="relative rounded-3xl overflow-hidden mb-12 hidden md:block border border-white/10 group">
+                      <img 
+                        src="https://picsum.photos/seed/consultant/800/400" 
+                        alt="Consultation"
+                        className="w-full h-48 object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-500"
+                        referrerPolicy="no-referrer"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-r from-black via-transparent to-transparent" />
+                   </div>
+
+                   <p className="text-xl text-gray-400 mb-12 max-w-md leading-relaxed">
+                    Let’s discuss how we can grow your business with the right strategy. Experience the difference of working with a certified growth agency.
+                   </p>
+                   
+                   <div className="space-y-8">
+                      <div className="flex items-center gap-6 group">
+                        <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-gold group-hover:bg-gold transition-all duration-300 group-hover:text-white">
+                           <Mail className="w-8 h-8" />
+                        </div>
+                        <div>
+                          <p className="text-xs text-gray-500 uppercase tracking-[0.2em] font-bold mb-1">Email Us</p>
+                          <p className="text-xl font-bold text-white">site2sel@gmail.com</p>
+                        </div>
+                      </div>
+                      <div className="flex items-center gap-6 group">
+                        <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-gold group-hover:bg-gold transition-all duration-300 group-hover:text-white">
+                           <MessageSquare className="w-8 h-8" />
+                        </div>
+                        <div>
+                          <p className="text-xs text-gray-500 uppercase tracking-[0.2em] font-bold mb-1">WhatsApp</p>
+                          <p className="text-xl font-bold text-white">+92 339 5200712</p>
+                        </div>
+                      </div>
+                   </div>
+                </motion.div>
+
+                <motion.div 
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  className="bg-white rounded-[40px] p-8 md:p-14 shadow-2xl relative"
+                >
+                   <form 
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      window.open(whatsappUrl, '_blank');
+                    }}
+                    className="grid grid-cols-1 md:grid-cols-2 gap-6"
+                  >
+                    <div className="space-y-2">
+                        <label className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 ml-1">Full Name</label>
+                        <Input required placeholder="Enter full name" className="h-16 rounded-2xl border-gray-100 bg-gray-50 focus:bg-white transition-all ring-offset-foreground focus-visible:ring-gold" />
+                    </div>
+                    <div className="space-y-2">
+                        <label className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 ml-1">Company</label>
+                        <Input required placeholder="Enter company name" className="h-16 rounded-2xl border-gray-100 bg-gray-50 focus:bg-white transition-all ring-offset-foreground focus-visible:ring-gold" />
+                    </div>
+                    <div className="space-y-2">
+                      <label className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 ml-1">Email Address</label>
+                      <Input required type="email" placeholder="example@domain.com" className="h-16 rounded-2xl border-gray-100 bg-gray-50 focus:bg-white transition-all ring-offset-foreground focus-visible:ring-gold" />
+                    </div>
+                     <div className="space-y-2">
+                      <label className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 ml-1">Phone Number</label>
+                      <Input required placeholder="+92 XXX XXXXXXX" className="h-16 rounded-2xl border-gray-100 bg-gray-50 focus:bg-white transition-all ring-offset-foreground focus-visible:ring-gold" />
+                    </div>
+                     <div className="space-y-2 md:col-span-2">
+                      <label className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 ml-1">Service Needed</label>
+                      <select className="flex h-16 w-full rounded-2xl border border-gray-100 bg-gray-50 px-4 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 transition-all appearance-none cursor-pointer">
+                        <option>Website Development</option>
+                        <option>Digital Marketing (Performance)</option>
+                        <option>E-commerce Solutions (A to Z)</option>
+                        <option>Social Media Management</option>
+                        <option>Strategy & Consultation</option>
+                      </select>
+                    </div>
+                    <div className="space-y-2 md:col-span-2">
+                      <label className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 ml-1">Your Message</label>
+                      <Textarea className="min-h-[140px] rounded-2xl border-gray-100 bg-gray-50 focus:bg-white transition-all ring-offset-foreground focus-visible:ring-gold p-4" placeholder="Tell us about your project or business goals..." />
+                    </div>
+                    <div className="md:col-span-2 pt-4">
+                      <Button type="submit" className="w-full h-18 rounded-2xl bg-gold hover:bg-black text-white text-xl font-black transition-all shadow-2xl shadow-gold/30 uppercase tracking-widest">
+                        Send via WhatsApp
+                      </Button>
+                      <p className="text-center text-[10px] text-gray-400 mt-6 uppercase tracking-widest leading-relaxed">We usually respond within 2-4 hours. Your data is protected by our privacy policy.</p>
+                    </div>
+                  </form>
+                </motion.div>
+             </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };
